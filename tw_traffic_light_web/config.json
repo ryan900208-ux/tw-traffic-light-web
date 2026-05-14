@@ -1,0 +1,34 @@
+{
+  "total_assets": 200000,
+  "cash": 20000,
+  "positions": [
+    {
+      "name": "元太",
+      "ticker": "8069.TWO",
+      "shares": 500,
+      "cost": 196.0,
+      "role": "彩色電子紙成長股"
+    },
+    {
+      "name": "東元",
+      "ticker": "1504.TW",
+      "shares": 0,
+      "cost": null,
+      "role": "AI資料中心電力 / 重電"
+    },
+    {
+      "name": "英業達",
+      "ticker": "2356.TW",
+      "shares": 0,
+      "cost": null,
+      "role": "AI伺服器"
+    },
+    {
+      "name": "中信金",
+      "ticker": "2891.TW",
+      "shares": 0,
+      "cost": null,
+      "role": "金融防守股"
+    }
+  ]
+}
